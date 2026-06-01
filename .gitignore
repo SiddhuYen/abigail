@@ -1,0 +1,13 @@
+mlruns/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# model checkpoints
+model_weights_epoch_*.pth
+
+# optional: ignore all PyTorch weight files
+# *.pth
+
